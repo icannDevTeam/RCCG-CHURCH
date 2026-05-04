@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Live · RCCG City of David Jakarta</title>
+  <meta name="description" content="Watch live worship services and past sermons from RCCG City of David Jakarta. Join us live every Sunday at 10:00 AM Jakarta time (WIB)." />
+  <meta property="og:title" content="Watch Live · RCCG City of David Jakarta" />
+  <meta property="og:description" content="Stream Sunday service live and watch past messages anytime." />
+  <meta property="og:image" content="image/streaming.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="image/logo.jpg" />
+  <link rel="apple-touch-icon" href="image/logo.jpg" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <!-- ===== Page Hero ===== -->
+  <section class="page-hero compact">
+    <div class="page-hero-bg" style="background-image:url('image/streaming.jpeg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-inner">
+      <p class="eyebrow">Live · Online · On-Demand</p>
+      <h1>Worship with us, <em>wherever you are.</em></h1>
+      <p class="page-hero-sub">Join Sunday service live, catch up on past messages, and connect with the family from anywhere in the world.</p>
+      <nav class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Watch</span></nav>
+    </div>
+  </section>
+
+  <!-- ===== Live Hub ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="live-hub">
+        <div class="live-main">
+          <div class="live-header">
+            <div id="live-badge" class="live-badge offline"><span class="dot"></span> Offline · Next service Sunday 10 AM WIB</div>
+            <div id="countdown" class="countdown" aria-label="Time until next service"></div>
+          </div>
+          <div id="live-player" class="live-player"></div>
+          <div class="live-meta">
+            <div>
+              <h3>Sunday Worship Service</h3>
+              <p>Every Sunday · 10:00 AM Jakarta time (WIB) · Streamed live on YouTube</p>
+            </div>
+            <a href="https://www.youtube.com/@rccgcityofdavidjakartaindo655" target="_blank" rel="noopener" class="btn btn-outline">Open on YouTube ↗</a>
+          </div>
+        </div>
+        <aside class="live-side">
+          <div id="live-chat" class="live-chat"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Schedule strip ===== -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow gold">Weekly Services</p>
+        <h2>Tune in throughout the week.</h2>
+      </div>
+      <div class="schedule-grid">
+        <div class="schedule-card reveal">
+          <div class="sch-day">SUN</div>
+          <div>
+            <h4>Sunday Worship Service</h4>
+            <p>10:00 AM WIB · In-person &amp; online</p>
+          </div>
+        </div>
+        <div class="schedule-card reveal">
+          <div class="sch-day">MON</div>
+          <div>
+            <h4>Prayer Meeting</h4>
+            <p>7:00 to 8:00 PM WIB · Online</p>
+          </div>
+        </div>
+        <div class="schedule-card reveal">
+          <div class="sch-day">FRI</div>
+          <div>
+            <h4>Holy Ghost Night (monthly)</h4>
+            <p>8:00 PM WIB · In-person</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Past Sermons ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow gold">Past Messages</p>
+          <h2>Catch up anytime.</h2>
+        </div>
+        <a href="https://www.youtube.com/@rccgcityofdavidjakartaindo655" target="_blank" rel="noopener" class="btn btn-outline">All Messages →</a>
+      </div>
+      <div id="sermon-grid" class="message-grid"></div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="assets/script.js"></script>
+</body>
+</html>

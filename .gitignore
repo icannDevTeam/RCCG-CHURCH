@@ -1,0 +1,33 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env / secrets (never commit any of these)
+.env
+.env.*
+*.env
+secrets.*
+*.pem
+*.key
+*.p12
+config.local.*
+
+# Node (in case tooling is added later)
+node_modules/
+
+# Scraped third-party reference pages (contain leaked API keys, not used by the site)
+image/Serve.htm
+image/Serve_files/
+image/theman.htm
+image/theman_files/
+image/https___origin.lcbcchurch.com_GetImage.avif
